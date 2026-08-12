@@ -1,0 +1,40 @@
+.about {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.about h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.about h4 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.about-details {
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.about-details p {
+  margin: 12px 0;
+}

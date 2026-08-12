@@ -1,0 +1,48 @@
+.skills {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill-card {
+  width: 220px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  text-align: left;
+}
+
+.skill-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.skill-card p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .skill-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+.skill-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
